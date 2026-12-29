@@ -1,0 +1,6 @@
+{
+  "name": "Proofmark",
+  "description": "Paste any headline, excerpt, or forwarded news claim to receive a structured credibility verdict with claim-by-claim findings and supporting context.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
